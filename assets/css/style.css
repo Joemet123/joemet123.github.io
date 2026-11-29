@@ -4071,6 +4071,34 @@ main.solvers-page--console #mwz-union,
 main.solvers-page--console .solver-index a[href="#mwz-union"]           { --mc: #BCA3FF; }
 main.solvers-page--console #mwz-ascension,
 main.solvers-page--console .solver-index a[href="#mwz-ascension"]       { --mc: #FF8FB1; }
+main.solvers-page--console #bo4-ix,
+main.solvers-page--console .solver-index a[href="#bo4-ix"]              { --mc: #FFA65C; }
+main.solvers-page--console #bo4-blood,
+main.solvers-page--console .solver-index a[href="#bo4-blood"]           { --mc: var(--blue-bright); }
+main.solvers-page--console #bo4-classified,
+main.solvers-page--console .solver-index a[href="#bo4-classified"]      { --mc: #FF8093; }
+main.solvers-page--console #bo4-dotn,
+main.solvers-page--console .solver-index a[href="#bo4-dotn"]            { --mc: #BCA3FF; }
+main.solvers-page--console #bo4-ancient,
+main.solvers-page--console .solver-index a[href="#bo4-ancient"]         { --mc: #62D8F2; }
+main.solvers-page--console #bo4-alpha,
+main.solvers-page--console .solver-index a[href="#bo4-alpha"]           { --mc: #FFA65C; }
+main.solvers-page--console #bo4-tag,
+main.solvers-page--console .solver-index a[href="#bo4-tag"]             { --mc: #FF8FB1; }
+main.solvers-page--console #iw-spaceland,
+main.solvers-page--console .solver-index a[href="#iw-spaceland"]        { --mc: #FF8FB1; }
+main.solvers-page--console #iw-rave,
+main.solvers-page--console .solver-index a[href="#iw-rave"]             { --mc: #BCA3FF; }
+main.solvers-page--console #iw-shaolin,
+main.solvers-page--console .solver-index a[href="#iw-shaolin"]          { --mc: #FF8093; }
+main.solvers-page--console #iw-radioactive,
+main.solvers-page--console .solver-index a[href="#iw-radioactive"]      { --mc: #FFA65C; }
+main.solvers-page--console #iw-beast,
+main.solvers-page--console .solver-index a[href="#iw-beast"]            { --mc: #62D8F2; }
+main.solvers-page--console #bo3-origins,
+main.solvers-page--console .solver-index a[href="#bo3-origins"]         { --mc: #FFA65C; }
+main.solvers-page--console #bo3-moon,
+main.solvers-page--console .solver-index a[href="#bo3-moon"]            { --mc: #62D8F2; }
 
 /* Header */
 main.solvers-page--console .solver-hero {
