@@ -4099,6 +4099,16 @@ main.solvers-page--console #bo3-origins,
 main.solvers-page--console .solver-index a[href="#bo3-origins"]         { --mc: #FFA65C; }
 main.solvers-page--console #bo3-moon,
 main.solvers-page--console .solver-index a[href="#bo3-moon"]            { --mc: #62D8F2; }
+main.solvers-page--console #cw-diemaschine,
+main.solvers-page--console .solver-index a[href="#cw-diemaschine"]      { --mc: #62D8F2; }
+main.solvers-page--console #cw-firebasez,
+main.solvers-page--console .solver-index a[href="#cw-firebasez"]        { --mc: #FFA65C; }
+main.solvers-page--console #cw-mauer,
+main.solvers-page--console .solver-index a[href="#cw-mauer"]            { --mc: #FF8093; }
+main.solvers-page--console #cw-forsaken,
+main.solvers-page--console .solver-index a[href="#cw-forsaken"]         { --mc: #BCA3FF; }
+main.solvers-page--console #cw-outbreak,
+main.solvers-page--console .solver-index a[href="#cw-outbreak"]         { --mc: #FF8FB1; }
 
 /* Header */
 main.solvers-page--console .solver-hero {
